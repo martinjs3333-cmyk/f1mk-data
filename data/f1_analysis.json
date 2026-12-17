@@ -7,29 +7,13 @@
     "publishedAt": "2026-12-08T18:30:32Z",
     "channelTitle": "FORMULA 1",
     "channelScore": 1,
-    "viewCount": "672225",
-    "likeCount": "6645",
+    "viewCount": "673256",
+    "likeCount": "6654",
     "durationSec": 836,
     "tags": [
       "ANALYSIS"
     ],
     "url": "https://www.youtube.com/watch?v=h_ftejhIp1M"
-  },
-  {
-    "id": "Gf0M_dUfByU",
-    "title": "Precision, Recall and F1 Explained: How to Read a Confusion Matrix, Made Simple!!!",
-    "description": "Precision, Recall & F1, Made Simple!!!\n\nHow can a spam filter score 90% accuracy and catch zero spam? In this lesson we expose the 90% lie with a 100-email example, build the confusion matrix, and grade one real model: precision 8/12 (about 67%), recall 8/10 (80%), accuracy 94/100 (94%) — then roll both into the F1 score (0.73) and learn when each metric rules, from spam filters to cancer screening. Next lesson: the bias-variance tradeoff.\n\nChapters:\n0:00 Norm's question: what is wrong with accu",
-    "thumbnail": "https://i.ytimg.com/vi/Gf0M_dUfByU/maxresdefault.jpg",
-    "publishedAt": "2026-12-04T15:00:38Z",
-    "channelTitle": "Practical Data Science",
-    "channelScore": 0.5,
-    "viewCount": "6",
-    "likeCount": "0",
-    "durationSec": 363,
-    "tags": [
-      "ANALYSIS"
-    ],
-    "url": "https://www.youtube.com/watch?v=Gf0M_dUfByU"
   },
   {
     "id": "TLVUrActZaE",
@@ -39,7 +23,7 @@
     "publishedAt": "2026-12-01T17:02:08Z",
     "channelTitle": "FORMULA 1",
     "channelScore": 1,
-    "viewCount": "372332",
+    "viewCount": "372553",
     "likeCount": "2587",
     "durationSec": 1151,
     "tags": [
@@ -55,7 +39,7 @@
     "publishedAt": "2026-12-01T11:53:53Z",
     "channelTitle": "WilfratF1",
     "channelScore": 0.5,
-    "viewCount": "112302",
+    "viewCount": "112315",
     "likeCount": "3915",
     "durationSec": 72,
     "tags": [
@@ -87,8 +71,8 @@
     "publishedAt": "2026-11-24T18:03:52Z",
     "channelTitle": "FORMULA 1",
     "channelScore": 1,
-    "viewCount": "563562",
-    "likeCount": "5774",
+    "viewCount": "563614",
+    "likeCount": "5776",
     "durationSec": 867,
     "tags": [
       "ANALYSIS"
@@ -103,7 +87,7 @@
     "publishedAt": "2026-11-24T09:27:55Z",
     "channelTitle": "The F1 Explained",
     "channelScore": 0.5,
-    "viewCount": "951238",
+    "viewCount": "951340",
     "likeCount": "4538",
     "durationSec": 601,
     "tags": [
@@ -119,7 +103,7 @@
     "publishedAt": "2026-11-22T11:25:50Z",
     "channelTitle": "Peter Windsor",
     "channelScore": 0.5,
-    "viewCount": "174813",
+    "viewCount": "174815",
     "likeCount": "3560",
     "durationSec": 1559,
     "tags": [
@@ -152,7 +136,7 @@
     "publishedAt": "2026-11-16T12:18:04Z",
     "channelTitle": "The Race F1 Podcast",
     "channelScore": 0.5,
-    "viewCount": "49126",
+    "viewCount": "49132",
     "likeCount": "516",
     "durationSec": 4336,
     "tags": [
@@ -185,7 +169,7 @@
     "publishedAt": "2026-11-03T17:30:08Z",
     "channelTitle": "FORMULA 1",
     "channelScore": 1,
-    "viewCount": "528784",
+    "viewCount": "528808",
     "likeCount": "5495",
     "durationSec": 861,
     "tags": [
@@ -208,22 +192,6 @@
       "ANALYSIS"
     ],
     "url": "https://www.youtube.com/watch?v=mimS5PUEKJU"
-  },
-  {
-    "id": "WViE8T1aRQo",
-    "title": "2026 F1 Mexican GP race analysis by Peter Windsor",
-    "description": "SPOILER ALERT: Peter Windsor details the key elements of a dramatic, compelling and often emotional day in Mexico. Watchable in 4k.\nBecome a channel member to enjoy our live race chats and other premium content:\nhttps//www.youtube.com/@peterwindsor/join\nAlternative race stats courtesy of Aleš Norskŷ:\nwww.GPfactsandnumbers.com \nWith thanks to Jetcraft, the world's largest buyer and seller of executive jets: https://jetcraft.com\nTo TrackNinja, a lap-timer and data app designed to help users improv",
-    "thumbnail": "https://i.ytimg.com/vi/WViE8T1aRQo/maxresdefault.jpg",
-    "publishedAt": "2026-11-02T02:09:33Z",
-    "channelTitle": "Peter Windsor",
-    "channelScore": 0.5,
-    "viewCount": "132503",
-    "likeCount": "2738",
-    "durationSec": 1706,
-    "tags": [
-      "ANALYSIS"
-    ],
-    "url": "https://www.youtube.com/watch?v=WViE8T1aRQo"
   },
   {
     "id": "5j0TQxXXNdY",
@@ -249,13 +217,29 @@
     "publishedAt": "2026-10-13T16:00:10Z",
     "channelTitle": "FORMULA 1",
     "channelScore": 1,
-    "viewCount": "405767",
+    "viewCount": "405779",
     "likeCount": "3035",
     "durationSec": 959,
     "tags": [
       "ANALYSIS"
     ],
     "url": "https://www.youtube.com/watch?v=UjVcLXIrlkY"
+  },
+  {
+    "id": "WViE8T1aRQo",
+    "title": "2026 F1 Mexican GP race analysis by Peter Windsor",
+    "description": "SPOILER ALERT: Peter Windsor details the key elements of a dramatic, compelling and often emotional day in Mexico. Watchable in 4k.\nBecome a channel member to enjoy our live race chats and other premium content:\nhttps//www.youtube.com/@peterwindsor/join\nAlternative race stats courtesy of Aleš Norskŷ:\nwww.GPfactsandnumbers.com \nWith thanks to Jetcraft, the world's largest buyer and seller of executive jets: https://jetcraft.com\nTo TrackNinja, a lap-timer and data app designed to help users improv",
+    "thumbnail": "https://i.ytimg.com/vi/WViE8T1aRQo/maxresdefault.jpg",
+    "publishedAt": "2026-11-02T02:09:33Z",
+    "channelTitle": "Peter Windsor",
+    "channelScore": 0.5,
+    "viewCount": "132503",
+    "likeCount": "2738",
+    "durationSec": 1706,
+    "tags": [
+      "ANALYSIS"
+    ],
+    "url": "https://www.youtube.com/watch?v=WViE8T1aRQo"
   },
   {
     "id": "gVjKUVNzCGc",
@@ -265,7 +249,7 @@
     "publishedAt": "2026-11-01T00:54:40Z",
     "channelTitle": "Peter Windsor",
     "channelScore": 0.5,
-    "viewCount": "75933",
+    "viewCount": "75934",
     "likeCount": "1329",
     "durationSec": 929,
     "tags": [
